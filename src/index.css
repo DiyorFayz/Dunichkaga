@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@theme {
+  --font-fredoka: 'Fredoka', cursive, sans-serif;
+  --font-quicksand: 'Quicksand', sans-serif;
+
+  --color-peach-50: #FFF5F2;
+  --color-peach-100: #FFEBE5;
+  --color-peach-200: #FFD7CC;
+  --color-peach-300: #FFBFAE;
+  --color-peach-400: #FFA08B;
+  --color-peach-500: #FF8066;
+
+  --color-cream-50: #FFFAF5;
+  --color-cream-100: #FFF6EC;
+  --color-cream-200: #FEEDD9;
+  --color-cream-300: #FDE1C0;
+  --color-cream-400: #FBD2A2;
+
+  --color-lavender-50: #F7F3FC;
+  --color-lavender-100: #EEE6FA;
+  --color-lavender-200: #DED0F5;
+  --color-lavender-300: #C9B2EE;
+  --color-lavender-400: #B090E4;
+  --color-lavender-500: #946BD4;
+
+  --color-mint-50: #F0FBF5;
+  --color-mint-100: #E1F7EC;
+  --color-mint-200: #C2EED7;
+  --color-mint-300: #9EE2BF;
+  --color-mint-400: #75D2A4;
+  --color-mint-500: #4EB884;
+}
+
+/* Mobile & Touch performance optimizations for Android & iOS */
+html, body {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  text-rendering: optimizeLegibility;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+/* Hardware accelerated layer helper */
+.gpu-accelerated {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+  will-change: transform;
+}
+
+/* Claymorphism surfaces optimized for mobile GPU */
+.clay-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 246, 242, 0.98) 100%);
+  box-shadow: 
+    0 8px 20px rgba(185, 160, 190, 0.18),
+    inset 2px 3px 6px rgba(255, 255, 255, 0.9),
+    inset -2px -3px 6px rgba(190, 165, 175, 0.12);
+  border-radius: 1.75rem;
+  border: 2.5px solid rgba(255, 255, 255, 0.85);
+  transform: translateZ(0);
+}
+
+.clay-card-peach {
+  background: linear-gradient(135deg, #FFEBE5 0%, #FFD9D0 100%);
+  box-shadow: 
+    0 8px 18px rgba(235, 150, 140, 0.22),
+    inset 2px 2px 5px rgba(255, 255, 255, 0.85),
+    inset -2px -3px 6px rgba(210, 120, 110, 0.15);
+  border: 2.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 1.75rem;
+  transform: translateZ(0);
+}
+
+.clay-card-lavender {
+  background: linear-gradient(135deg, #F5EEFD 0%, #E9DAFC 100%);
+  box-shadow: 
+    0 8px 18px rgba(175, 145, 215, 0.2),
+    inset 2px 2px 5px rgba(255, 255, 255, 0.9),
+    inset -2px -3px 6px rgba(150, 120, 195, 0.15);
+  border: 2.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 1.75rem;
+  transform: translateZ(0);
+}
+
+.clay-card-mint {
+  background: linear-gradient(135deg, #EBFBF3 0%, #D4F4E3 100%);
+  box-shadow: 
+    0 8px 18px rgba(120, 195, 155, 0.2),
+    inset 2px 2px 5px rgba(255, 255, 255, 0.9),
+    inset -2px -3px 6px rgba(90, 165, 125, 0.15);
+  border: 2.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 1.75rem;
+  transform: translateZ(0);
+}
+
+.clay-card-cream {
+  background: linear-gradient(135deg, #FFFDF8 0%, #FFF4E2 100%);
+  box-shadow: 
+    0 8px 18px rgba(215, 185, 140, 0.2),
+    inset 2px 2px 5px rgba(255, 255, 255, 0.9),
+    inset -2px -3px 6px rgba(190, 155, 105, 0.14);
+  border: 2.5px solid rgba(255, 255, 255, 0.9);
+  border-radius: 1.75rem;
+  transform: translateZ(0);
+}
+
+/* Clay Buttons - Mobile Friendly (44px+ touch targets) */
+.clay-button {
+  cursor: pointer;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-family: 'Fredoka', cursive, sans-serif;
+  letter-spacing: 0.02em;
+  user-select: none;
+  -webkit-user-select: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  transform: translateZ(0);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.clay-button:active {
+  transform: scale(0.96) translateZ(0);
+}
+
+.clay-button-peach {
+  background: linear-gradient(180deg, #FFA994 0%, #FF8566 100%);
+  color: #FFFFFF;
+  box-shadow: 
+    0 6px 16px rgba(255, 133, 102, 0.35),
+    inset 0 2px 4px rgba(255, 255, 255, 0.6),
+    inset 0 -3px 5px rgba(190, 65, 35, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.clay-button-lavender {
+  background: linear-gradient(180deg, #BF9EF6 0%, #A277EA 100%);
+  color: #FFFFFF;
+  box-shadow: 
+    0 6px 16px rgba(162, 119, 234, 0.35),
+    inset 0 2px 4px rgba(255, 255, 255, 0.6),
+    inset 0 -3px 5px rgba(110, 60, 180, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.clay-button-mint {
+  background: linear-gradient(180deg, #7ADBB0 0%, #54C694 100%);
+  color: #FFFFFF;
+  box-shadow: 
+    0 6px 16px rgba(84, 198, 148, 0.35),
+    inset 0 2px 4px rgba(255, 255, 255, 0.6),
+    inset 0 -3px 5px rgba(40, 145, 95, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.clay-button-cream {
+  background: linear-gradient(180deg, #FFFDF8 0%, #FFF0D6 100%);
+  color: #5C4B3A;
+  box-shadow: 
+    0 5px 12px rgba(185, 155, 120, 0.22),
+    inset 0 2px 4px rgba(255, 255, 255, 0.9),
+    inset 0 -2px 4px rgba(160, 125, 80, 0.16);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.clay-button-gold {
+  background: linear-gradient(180deg, #FFD166 0%, #F4A261 100%);
+  color: #4A2800;
+  box-shadow: 
+    0 6px 16px rgba(244, 162, 97, 0.35),
+    inset 0 2px 4px rgba(255, 255, 255, 0.7),
+    inset 0 -3px 5px rgba(175, 95, 30, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+/* 3D clay frame */
+.clay-frame {
+  background: linear-gradient(145deg, #FFFFFF, #FFF2EC);
+  box-shadow: 
+    0 10px 24px rgba(180, 140, 160, 0.22),
+    inset 3px 4px 8px rgba(255, 255, 255, 0.95),
+    inset -3px -4px 8px rgba(200, 150, 160, 0.15);
+  border-radius: 2.25rem;
+  border: 5px solid #FFFFFF;
+  transform: translateZ(0);
+}
+
+/* 3D clay badge */
+.clay-badge {
+  box-shadow: 
+    0 3px 8px rgba(160, 130, 160, 0.14),
+    inset 1px 1px 3px rgba(255, 255, 255, 0.85),
+    inset -1px -1px 3px rgba(0, 0, 0, 0.05);
+  border-radius: 9999px;
+}
+
+/* 3D Polaroid frame for memories - Smooth for Android */
+.clay-polaroid {
+  background: #FFFFFF;
+  box-shadow: 
+    0 8px 18px rgba(160, 130, 160, 0.16),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9),
+    inset -2px -2px 5px rgba(0, 0, 0, 0.04);
+  border-radius: 1.25rem;
+  transform: translateZ(0);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clay-bg-canvas {
+  background-color: #FFF8F3;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(255, 229, 217, 0.7) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(226, 212, 240, 0.7) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, rgba(216, 243, 220, 0.5) 0%, transparent 50%);
+  background-attachment: scroll; /* Fix for iOS and mobile scroll lag */
+}
