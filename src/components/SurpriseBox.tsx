@@ -123,7 +123,7 @@ export const SurpriseBox: React.FC<SurpriseBoxProps> = ({ onRestart, onBack }) =
                 </p>
                 <p className="flex items-start gap-1.5">
                   <CheckCircle className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5" />
-                  <span><b>Singling Sabrinadan:</b> "Siz eng zo'r opasiz! Sizni butun dunyodan ham ko'proq yaxshi ko'raman!"</span>
+                  <span><b>Opang Sabrinadan:</b> "Mening erka va shirin singilcham, tug'ilgan kuning bilan! Seni butun dunyodan ham ko'proq yaxshi ko'raman!"</span>
                 </p>
               </div>
 

@@ -99,7 +99,7 @@ export const App: React.FC = () => {
 
       {/* Global Footer */}
       <footer className="w-full py-3 px-2 text-center text-[11px] sm:text-xs text-gray-500 font-semibold z-10 flex items-center justify-center gap-1">
-        <span>Cheksiz mehr bilan Dadam, Onam, Diyorbek va Sabrina nomidan</span>
+        <span>Cheksiz mehr bilan Dadam, Onam, Diyorbek va opang Sabrina nomidan</span>
         <Heart className="w-3 h-3 text-rose-500 fill-rose-500 inline" />
         <span>• Dunichka uchun</span>
       </footer>

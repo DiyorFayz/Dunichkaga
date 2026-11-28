@@ -54,13 +54,13 @@ const WISHES_DATA: WishCardData[] = [
   },
   {
     id: 'sabrina',
-    sender: 'Singling Sabrinadan',
-    relation: 'Kichik singilchaning beg\'ubor muhabbati',
+    sender: 'Opang Sabrinadan',
+    relation: 'Mehribon va suyukli opa mehri',
     photo: '/images/cafe_family.webp',
-    icon: '👧🎀',
+    icon: '👭🌸',
     bgColor: 'mint',
-    badge: 'Singilcha tilagi 🍭',
-    fullMessage: 'Dunyoxon opajon, tug\'ilgan kuningiz bilan tabriklayman! Siz eng chiroyli, eng mehribon opasiz. Biz birga doim o\'ynaymiz, sirlashamiz, kulishamiz. Ilohim doim birga bo\'laylik, menga yangi qiziqarli narsalarni o\'rgating va doim shunday shirin bo\'lib yuring! Sizni juda yaxshi ko\'raman opajon! 💖',
+    badge: 'Opa tilagi 💖',
+    fullMessage: 'Mening jonim, erka va shirin singilcham Dunyoxon! Tug\'ilgan kuning muborak bo\'lsin! Sen bizning uyimizning cheksiz quvonchisan. Har doim shunday quvnoq, aqlli, chiroyli va odobli qiz bo\'lib ulg\'ay. Qadamlaring doimo oq, orzularing yuksak bo\'lsin. Opang seni har doim yaxshi ko\'radi, doim qo\'llab-quvvatlaydi va sen bilan faxrlanadi! Yana bir bor tavallud ayyoming qutlug\' bo\'lsin, Dunichkam! 💖🌸',
   },
 ];
 
@@ -225,7 +225,7 @@ export const WishesHub: React.FC<WishesHubProps> = ({ onNext, onBack }) => {
           Yurakdan Chiqqan Samimiy Tilaklar 💌
         </h2>
         <p className="mt-1.5 text-xs sm:text-sm md:text-base text-gray-600 max-w-lg mx-auto">
-          Dadam, onam, akang Diyorbek va singling Sabrina tomonidan Dunyoxon uchun maxsus ezgu tilaklar!
+          Dadam, onam, akang Diyorbek va opang Sabrina tomonidan Dunyoxon uchun maxsus ezgu tilaklar!
         </p>
       </div>
 

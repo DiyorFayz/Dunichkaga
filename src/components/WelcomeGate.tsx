@@ -67,7 +67,7 @@ export const WelcomeGate: React.FC<WelcomeGateProps> = ({ onOpenWishes }) => {
           Dunyoxon Birthday Hub
         </h1>
         <p className="mt-1.5 text-xs sm:text-sm md:text-base text-gray-600 max-w-md mx-auto font-medium px-2">
-          Dadam, onam, akasi Diyorbek va singlisi Sabrina tomonidan <span className="font-bold text-rose-600">Dunyoxon</span> uchun tayyorlangan sehrli tabriklar maskani! 🎂✨
+          Dadam, onam, akasi Diyorbek va opasi Sabrina tomonidan <span className="font-bold text-rose-600">Dunyoxon</span> uchun tayyorlangan sehrli tabriklar maskani! 🎂✨
         </p>
       </motion.div>
 
